@@ -32,13 +32,15 @@ My ambition is to grow **Dixon Innovative Labs** at the intersection of hands-on
 
 ## Current development
 
-### D3CRYPT10N DESKTOP EFFECTS (D3)
+### D3CRYPT10N D3SKT0P Eff3CTS (D3)
 
-**In development · macOS software**
+**Desktop effects for Apple silicon Macs · Public release not yet verified**
 
-I’m developing a Matrix-inspired native macOS dynamic desktop experience under Dixon Innovative Labs. The direction emphasizes visual effects, performance, Apple Silicon, local operation, and user privacy.
+I’m developing D3 under Dixon Innovative Labs: animated code rain behind your app windows, with custom colors, phrases, motion, and per-display presets. The approved listing targets macOS 27.0 or later.
 
-I’m preparing D3 for a planned **Apple App Store release**, with a **custom version planned for GitHub**.
+[D3 showcase](https://github.com/K3ynetic/d3-desktop-effects-showcase) · [Product information](https://dixon-innovative-labs.squarespace.com/d3-desktop) · [Support](https://dixon-innovative-labs.squarespace.com/support) · [Privacy](https://dixon-innovative-labs.squarespace.com/privacy)
+
+The paid desktop app is planned for the Mac App Store. A separate, free D3 CodeFall Screensaver companion is planned for GitHub; neither product's source code is being made public.
 
 ### Morpheus
 
