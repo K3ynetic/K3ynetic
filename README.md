@@ -34,13 +34,13 @@ My ambition is to grow **Dixon Innovative Labs** at the intersection of hands-on
 
 ### D3CRYPT10N D3SKT0P Eff3CTS (D3)
 
-**Desktop effects for Apple silicon Macs · Public release not yet verified**
+**Released December 16, 2026 · v1.0 for Mac**
 
-I’m developing D3 under Dixon Innovative Labs: animated code rain behind your app windows, with custom colors, phrases, motion, and per-display presets. The approved listing targets macOS 27.0 or later.
+I released D3 under Dixon Innovative Labs: animated code rain behind your app windows, with custom colors, phrases, motion, and per-display presets. It requires an Apple silicon Mac with an M1 chip or later and macOS 27.0 or later.
 
-[D3 showcase](https://github.com/K3ynetic/d3-desktop-effects-showcase) · [Product information](https://dixon-innovative-labs.squarespace.com/d3-desktop) · [Support](https://dixon-innovative-labs.squarespace.com/support) · [Privacy](https://dixon-innovative-labs.squarespace.com/privacy)
+[Mac App Store](https://apps.apple.com/us/app/id6834151679) · [D3 showcase](https://github.com/K3ynetic/d3-desktop-effects-showcase) · [Product information](https://dixon-innovative-labs.squarespace.com/d3-desktop) · [Support](https://dixon-innovative-labs.squarespace.com/support) · [Privacy](https://dixon-innovative-labs.squarespace.com/privacy)
 
-The paid desktop app is planned for the Mac App Store. A separate, free D3 CodeFall Screensaver companion is planned for GitHub; neither product's source code is being made public.
+D3 v1.0 is available on the Mac App Store for **$1.99 USD, one-time purchase, U.S. only**. Theme-file import/export is a future feature and is not included in v1.0. A separate, free D3 CodeFall Screensaver companion remains planned for GitHub. Application source stays private, and no app binaries are hosted on GitHub.
 
 ### Morpheus
 
